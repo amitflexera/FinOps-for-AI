@@ -1,0 +1,235 @@
+/* ─────────────────────────────────────────────────────────────────────
+   Flexera Design System Tokens
+   Sourced from: ui-component-library/src/theme/colors.css + theme.ts
+   ───────────────────────────────────────────────────────────────────── */
+:root {
+  /* Grays */
+  --black: #000000;
+  --gray100: #121619;
+  --gray90: #21272A;
+  --gray80: #343A3F;
+  --gray70: #4D5358;
+  --gray60: #697077;
+  --gray50: #878D96;
+  --gray40: #A2A9B0;
+  --gray30: #C1C7CD;
+  --gray25: #D3D7DD;
+  --gray20: #DDE1E6;
+  --gray15: #E8EAEE;
+  --gray10: #F2F4F8;
+  --gray05: #F8F9FB;
+  --gray00: #FBFCFD;
+  --white: #FFFFFF;
+
+  /* Blues (Flexera primary brand) */
+  --blue100: #041439;
+  --blue90: #051B4C;
+  --blue80: #061E57;
+  --blue70: #0A2B69;
+  --blue65: #103E83;
+  --blue60: #144D96;
+  --blue55: #206BB6;
+  --blue50: #277BC7;
+  --blue45: #308DD9;
+  --blue40: #379BE6;
+  --blue35: #50A9EA;
+  --blue30: #6DB8EC;
+  --blue25: #95CCF2;
+  --blue20: #BDDFF7;
+  --blue10: #E4F3FB;
+  --blue00: #F1F9FD;
+
+  /* Navys */
+  --navy100: #080D1D;
+  --navy90: #0A1024;
+  --navy80: #23283A;
+  --navy70: #3B4050;
+
+  /* Golds */
+  --gold90: #A86C1A;
+  --gold70: #CF8F36;
+  --gold50: #EAAE5B;
+  --gold40: #FFCD87;
+  --gold30: #FFDEB2;
+
+  /* Reds */
+  --red90: #A52744;
+  --red70: #C62F52;
+  --red60: #D0395C;
+  --red50: #D85A77;
+  --red40: #E07B92;
+  --red20: #F4CDD6;
+  --red10: #F8DEE4;
+  --red05: #FBEFF1;
+
+  /* Greens */
+  --green90: #0E5924;
+  --green70: #198038;
+  --green50: #24A148;
+  --green40: #42BE65;
+  --green30: #6FDC8C;
+  --green20: #A7F0BA;
+  --green10: #DEFBE6;
+
+  /* Purples */
+  --purple90: #551D72;
+  --purple70: #763A94;
+  --purple50: #9059AC;
+  --purple30: #D4BBDF;
+  --purple10: #EDE8F0;
+
+  /* Semantic tokens */
+  --color-primary: var(--blue60);
+  --color-primary-hover: var(--blue55);
+  --color-primary-light: var(--blue10);
+  --color-danger: var(--red70);
+  --color-danger-bg: var(--red05);
+  --color-warning: var(--gold70);
+  --color-warning-bg: var(--gold30);
+  --color-success: var(--green70);
+  --color-success-bg: var(--green10);
+  --color-text-primary: var(--gray90);
+  --color-text-secondary: var(--gray60);
+  --color-text-disabled: var(--gray40);
+  --color-border: var(--gray20);
+  --color-border-strong: var(--gray30);
+  --color-surface: var(--white);
+  --color-surface-subtle: var(--gray05);
+  --color-surface-muted: var(--gray10);
+
+  /* Provider colours */
+  --color-aws: #FF9900;
+  --color-aws-bg: #FFF7E6;
+  --color-azure: #0078D4;
+  --color-azure-bg: #E8F3FB;
+  --color-gcp: #34A853;
+  --color-gcp-bg: #E8F5EB;
+  --color-openai: #10A37F;
+  --color-openai-bg: #E8F8F3;
+  --color-anthropic: #D97706;
+  --color-anthropic-bg: #FEF3C7;
+  --color-bedrock: #FF9900;
+  --color-vertex: #4285F4;
+  --color-vertex-bg: #EBF1FE;
+
+  /* Data Cloud providers */
+  --color-databricks: #FF3621;
+  --color-databricks-bg: #FFF0EE;
+  --color-snowflake: #29B5E8;
+  --color-snowflake-bg: #E8F7FC;
+  --color-bigquery: #669DF6;
+  --color-bigquery-bg: #EDF3FE;
+
+  /* SaaS AI Tools */
+  --color-m365: #0078D4;
+  --color-m365-bg: #E8F3FB;
+  --color-github: #24292F;
+  --color-github-bg: #F0F0F0;
+  --color-salesforce: #00A1E0;
+  --color-salesforce-bg: #E5F5FC;
+  --color-atlassian: #0052CC;
+  --color-atlassian-bg: #E5EFFA;
+
+  /* Observability */
+  --color-datadog: #632CA6;
+  --color-datadog-bg: #F3EDFA;
+  --color-dynatrace: #1496FF;
+  --color-dynatrace-bg: #E8F4FF;
+  --color-logs: #3B82F6;
+  --color-metrics: #10B981;
+  --color-traces: #F59E0B;
+
+  /* Domain colours */
+  --color-domain-clouds: #FF9900;
+  --color-domain-data: #FF3621;
+  --color-domain-platforms: #10A37F;
+  --color-domain-saas: #0078D4;
+  --color-domain-observability: #632CA6;
+
+  /* Spacing (from BaseTheme.space) */
+  --space-xxs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-xms: 0.75rem;
+  --space-sm: 1rem;
+  --space-smd: 1.25rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xlg: 2.5rem;
+  --space-xxlg: 3rem;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.8125rem;
+  --font-size-base: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.06), 0 1px 3px rgba(0,0,0,0.1);
+  --shadow-md: 0 2px 8px rgba(0,0,0,0.08), 0 1px 3px rgba(0,0,0,0.06);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+
+  /* Nav */
+  --nav-width: 224px;
+  --nav-bg: var(--navy90);
+  --nav-text: rgba(255,255,255,0.75);
+  --nav-text-active: #FFFFFF;
+  --nav-item-hover: rgba(255,255,255,0.08);
+  --nav-item-active: var(--blue60);
+  --topbar-height: 52px;
+}
+
+/* ── Global reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  color: var(--color-text-primary);
+  background: var(--color-surface-subtle);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--gray25); border-radius: var(--radius-full); }
+::-webkit-scrollbar-thumb:hover { background: var(--gray40); }
+
+/* ── Utility classes ── */
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sr-only { position: absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }
+
+/* ── Animations ── */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes shimmer { 0% { background-position: -400px 0; } 100% { background-position: 400px 0; } }
+
+.fade-in { animation: fadeIn 0.18s ease-out; }
+
+.skeleton {
+  background: linear-gradient(90deg, var(--gray10) 25%, var(--gray15) 50%, var(--gray10) 75%);
+  background-size: 400px 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: var(--radius-sm);
+}

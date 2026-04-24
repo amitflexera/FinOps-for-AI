@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting…</title>
+    <script>
+      // SPA redirect for GitHub Pages — preserves the path for React Router
+      const base = '/FinOps-for-AI/'
+      const path = location.pathname.replace(base, '/')
+      sessionStorage.setItem('redirect', path + location.search + location.hash)
+      location.replace(base)
+    </script>
+  </head>
+  <body></body>
+</html>
